@@ -1,13 +1,12 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         
-        min_p=float("inf")
-        max_p=0
-        for curr in prices:
-            min_p=min(min_p,curr)
-            profit=curr-min_p
-            max_p=max(profit,max_p)
-        return max_p
+        min_p=prices[0]
+        profit=0
+        for p in prices:
+            min_p=min(min_p,p)
+            profit=max(profit,p-min_p)
+        return profit
                 
             
 sol=Solution()
