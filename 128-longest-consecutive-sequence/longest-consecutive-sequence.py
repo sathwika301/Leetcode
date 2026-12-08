@@ -7,8 +7,7 @@ class Solution:
                 count=1
                 x=n
                 while x+1 in s:
-                    x+=1
                     count+=1
+                    x+=1
                 longest=max(longest,count)
         return longest
-        
